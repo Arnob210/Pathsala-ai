@@ -1,0 +1,10 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-education",
+      "description": "Abstract educational background with books and geometry",
+      "imageUrl": "https://picsum.photos/seed/pathshala/1200/600",
+      "imageHint": "education geometry"
+    }
+  ]
+}
